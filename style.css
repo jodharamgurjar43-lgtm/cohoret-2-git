@@ -37,13 +37,13 @@ html, body{
 }
 
 #btmlft{
-    width: 300px;
+    width: 290px;
     position: absolute;
     bottom: 20%;
     left: 3%;
 }
 #btmlft h4{
-    margin-top: 30px;
+    margin-top: 29px;
     font-size: 30px;
 }
 #btmbar{
